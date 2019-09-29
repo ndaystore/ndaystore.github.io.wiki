@@ -1,1 +1,3 @@
-We will not be liable for damages or losses arising from the misuse of our research, resulting from illegal activities or unauthorized access to third party systems causing any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, or any harm or alterations to third party assets.
+We attest that all content published or sold in this site is aimed for research purposes only, and we encourage you to use it wisely and under the law.
+
+We will not be liable for damages or losses arising from the misuse of this research, resulting from the practice of illegal or criminal activities, or unauthorized access to third party systems, deriving on any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages to people or organizations.
