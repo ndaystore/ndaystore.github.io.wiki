@@ -1,0 +1,1 @@
+We will not be liable for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, resulting of unauthorized access to or alterations to third party assets or systems or illegal activities.
