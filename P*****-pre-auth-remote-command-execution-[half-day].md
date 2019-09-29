@@ -1,5 +1,5 @@
 ## Vulnerability
-* product: [P*****](../howtobid "please bid to more info")
+* product: [P*****](https://github.com/ndaystore/ndaystore.github.io/wiki/howtobid "please bid to more info")
 * edition: open source
 * downloads/week: `120`
 * vulnerable version: `<= 3.2.1`
@@ -29,4 +29,4 @@
 * current: `$2000 USD`
 * bids: `0`
 
-[How to Bid](../howtobid)
+[Bid now!](https://github.com/ndaystore/ndaystore.github.io/wiki/howtobid)
