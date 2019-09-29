@@ -1,5 +1,5 @@
 ## Vulnerability
-* product: [P*****](./howtobid "please bid to more info")
+* product: [P*****](../howtobid "please bid to more info")
 * edition: open source
 * downloads/week: `120`
 * vulnerable version: `<= 3.2.1`
@@ -28,3 +28,5 @@
 * starting: `$2000 USD`
 * current: `$2000 USD`
 * bids: `0`
+
+[How to Bid](../howtobid)
