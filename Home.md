@@ -8,7 +8,7 @@ Welcome to N-Day Store! we auction 0-days and half-day exploits discovered by ou
 
 ## How to bid
 
-We do not show publicly the exploit product to avoid web spiders to index our pages and minimize the time vendors could discover and patch these unreported vulnerabilities. In order to reveal the product, you can bid by following [this guide](./howtobid) and we can provide further details on the exploit.
+We do not show publicly the exploit product to avoid web spiders to index our pages and minimize the time vendors could discover and patch these unreported vulnerabilities. In order to reveal the product, you can bid by following [this guide](https://github.com/ndaystore/ndaystore.github.io/wiki/howtobid) and we can provide further details on the exploit.
 
 ## Contact
 
