@@ -24,9 +24,9 @@
 * google dork included: yes
 
 ## Auction
-* status: **open*
+* status: *open*
 * starting: `$2000 USD`
 * current: `$2000 USD`
 * bids: `0`
 
-[Bid now!](https://github.com/ndaystore/ndaystore.github.io/wiki/howtobid)
+[**BID!**](https://github.com/ndaystore/ndaystore.github.io/wiki/howtobid)
