@@ -1,19 +1,11 @@
+# N-Day Store
 
-## Vulnerability
-* **Product:** ***
-* **Affected versions:** <= 3.2.1
-* **Patched versions:** >= 3.2.2+001
-* **Platform**: PHP
-* **Architectures:** 32/64 bit
-* **Vulnerability type**: Unauthenticated Remote Command Execution
-* **Disclosed:** no
+Welcome to N-Day Store! we auction 0-days and half-day exploits discovered by our research team. We focus on undisclosed, unrevealed, undiscovered vulnerabilities, we test it, exploit it on a sandbox and once it is `100%` functional we sell it. Please, feel free to bid, buy or contact us.
 
-## Exploit
-* **Success rate:** 100%
-* **Time of execution:** immediate
-* **Crash after exploitation?:** no
-* **Works with default settings?:** yes
-* **Requires authentication?:** no
-* **Requires user interaction?:** no
-* **Requires user privileges?:** no
-* **Obtained privilege:** server's user privileges
+## Half-days
+
+* 
+
+## How to bid
+
+We do not show publicly the exploit product to avoid web spiders to index our pages and minimize the time vendors could discover and patch these unreported vulnerabilities. In order to reveal the product, you can bid by following [this guide](./howtobid) and we can provide further details on the exploit.
